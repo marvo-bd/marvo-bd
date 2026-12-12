@@ -1,4 +1,4 @@
-### Marvin Kabira — Backend & AI-Native Engineer
+### Marvin Kabira: Backend & AI-Native Engineer
 Building AI agent infrastructure, backend systems (Python/Flask, TypeScript, Next.js), and code security tooling out of Nairobi, Kenya.
 
 **Flagship Open-Source Projects (via [@soltrix-studios](https://github.com/soltrix-studios))**
