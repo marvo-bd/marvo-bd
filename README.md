@@ -1,10 +1,10 @@
-### Marvin Kabira: Backend & AI-Native Engineer
-Building AI agent infrastructure, backend systems (Python/Flask, TypeScript, Next.js), and code security tooling out of Nairobi, Kenya.
+### Marvin Kabira
 
-**Flagship Open-Source Projects (via [@soltrix-studios](https://github.com/soltrix-studios))**
-* **[Gardit](https://github.com/soltrix-studios/gardit)** — Self-hosted spend firewall, timeout locks, and human approval queue for parallel AI agents (PyPI, npm, Docker).
-* **[Syferit](https://github.com/soltrix-studios/syferit)** — Build-time code defense engine protecting JS/TS, Python, WebAssembly, Mobile, C#, and C/C++/Rust against AI reverse-engineering agents.
+Software engineer based in Nairobi, building developer tools, web apps, and desktop software at [Soltrix Studios](https://soltrixstudios.com).
 
-*Commercial systems (PostgreSQL POS/reconciliation software, M-Pesa payment integrations, and B2B Shopify/Airtable apps) are maintained in private repositories.*
+**Open Source**
+* **[Azai](https://github.com/marvo-bd/azai):** Local coding studio and MCP server that turns AI IDEs into hands-on tutors for Python and JavaScript.
+* **[Gardit](https://github.com/soltrix-studios/gardit):** Self-hosted spend firewall and approval queue for AI agents.
+* **[Syferit](https://github.com/soltrix-studios/syferit):** Build-time code defense engine built to resist AI reverse-engineering agents.
 
 [soltrixstudios.com](https://soltrixstudios.com) · [DEV.to](https://dev.to/soltrix_studios) · [LinkedIn](https://www.linkedin.com/in/marvin-kabira-664925420/)
